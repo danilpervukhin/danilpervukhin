@@ -11,15 +11,11 @@ Before data, I founded and ran a video production studio. That's where I learned
 |---|---|
 | Querying & modeling | SQL (CTEs, window functions), Google BigQuery |
 | Analysis | Python (pandas, NumPy, Matplotlib), R (RMarkdown) |
-| Visualization | Looker Studio, Power BI, Excel |
+| Visualization | Looker Studio, Excel |
 | Methods | Segmentation, cohort analysis, regression, classification, time-series forecasting |
 
-### 📊 Featured projects
-| Project | What it answers | Stack |
-|---|---|---|
-| [E-commerce SQL Analysis](#) | Which customers come back, and which products drive margin? | SQL, BigQuery |
-| [Sales & Retention Dashboard](#) | How are revenue, retention, and customer segments trending? | Looker Studio, Power BI |
-| *More in progress: forecasting in R, Python data pipeline* | | |
+### 📊 Projects
+🚧 Currently building: an e-commerce SQL analysis in BigQuery and a sales & retention dashboard in Looker Studio. Links coming soon.
 
 ### 📫 Contact
 [LinkedIn](https://linkedin.com/in/danilpervukhin) · danil.pervukhin@gmail.com
