@@ -15,7 +15,11 @@ Before data, I founded and ran a video production studio. That's where I learned
 | Methods | Segmentation, cohort analysis, regression, classification, time-series forecasting |
 
 ### 📊 Projects
-🚧 Currently building: an e-commerce SQL analysis in BigQuery and a sales & retention dashboard in Looker Studio. Links coming soon.
+| Project | What it answers | Stack |
+|---|---|---|
+| [E-commerce SQL Analysis](https://github.com/danilpervukhin/thelook-ecommerce-sql-analysis) | Revenue growth, cohort retention, RFM segments, and where the checkout funnel leaks | SQL (BigQuery), Python |
+
+🚧 Next up: an interactive sales & retention dashboard in Looker Studio.
 
 ### 📫 Contact
 [LinkedIn](https://linkedin.com/in/danilpervukhin) · danil.pervukhin@gmail.com
