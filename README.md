@@ -17,9 +17,10 @@ Before data, I founded and ran a video production studio. That's where I learned
 ### 📊 Projects
 | Project | What it answers | Stack |
 |---|---|---|
-| [E-commerce SQL Analysis](https://github.com/danilpervukhin/thelook-ecommerce-sql-analysis) | Revenue growth, cohort retention, RFM segments, and where the checkout funnel leaks | SQL (BigQuery), Python |
+| [E-commerce Sales Dashboard](https://github.com/danilpervukhin/ecommerce-sales-dashboard) · [live report](https://lookerstudio.google.com/reporting/41d2ccfd-8900-4c65-a500-7d6b7938a765) | How revenue, margin, customer acquisition, and returns are trending, in a 3-page interactive dashboard with KPIs validated against BigQuery | Looker Studio, SQL (BigQuery) |
+| [E-commerce SQL Analysis](https://github.com/danilpervukhin/ecommerce-sql-analysis) | Revenue growth, cohort retention, RFM segments, and where the checkout funnel leaks | SQL (BigQuery), Python |
 
-🚧 Next up: an interactive sales & retention dashboard in Looker Studio.
+🚧 Next up: the same dashboard rebuilt in Tableau.
 
 ### 📫 Contact
 [LinkedIn](https://linkedin.com/in/danilpervukhin) · danil.pervukhin@gmail.com
