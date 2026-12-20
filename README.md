@@ -10,17 +10,18 @@ Before data, I founded and ran a video production studio. That's where I learned
 | Area | Tools |
 |---|---|
 | Querying & modeling | SQL (CTEs, window functions), Google BigQuery |
-| Analysis | Python (pandas, NumPy, Matplotlib), R (RMarkdown) |
+| Analysis | Python (pandas, NumPy, statsmodels, Matplotlib), R (RMarkdown) |
 | Visualization | Looker Studio, Excel |
 | Methods | Segmentation, cohort analysis, regression, classification, time-series forecasting |
 
 ### 📊 Projects
 | Project | What it answers | Stack |
 |---|---|---|
+| [Movie Industry Analysis](https://github.com/danilpervukhin/movie-industry-analysis) | Whether a proven lead actor or director earns a better return on budget, across 7,055 films, using budget-tier comparisons and regression with controls | Python (pandas, statsmodels), Jupyter |
 | [E-commerce Sales Dashboard](https://github.com/danilpervukhin/ecommerce-sales-dashboard) · [live report](https://lookerstudio.google.com/reporting/41d2ccfd-8900-4c65-a500-7d6b7938a765) | How revenue, margin, customer acquisition, and returns are trending, in a 3-page interactive dashboard with KPIs validated against BigQuery | Looker Studio, SQL (BigQuery) |
 | [E-commerce SQL Analysis](https://github.com/danilpervukhin/ecommerce-sql-analysis) | Revenue growth, cohort retention, RFM segments, and where the checkout funnel leaks | SQL (BigQuery), Python |
 
-🚧 Next up: the same dashboard rebuilt in Tableau.
+🚧 Next up: predictive and statistical models in R and Python.
 
 ### 📫 Contact
 [LinkedIn](https://linkedin.com/in/danilpervukhin) · danil.pervukhin@gmail.com
